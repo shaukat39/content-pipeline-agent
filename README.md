@@ -134,11 +134,11 @@ Core Capabilities
 Sequential Agents: Research → Blog Writing → SEO → Quality Check
 Parallel Agents: Video Script + Social Media generation
 Orchestrator Agent: Coordinates entire pipeline
-LLM-Powered: Each agent uses Claude for intelligent processing
+LLM-Powered: Each agent uses Gemini for intelligent processing
 
 2. Tools Integration ✅
 
-Web Search Tool: Built-in Claude web search for current information
+Web Search Tool: Built-in Google web search for current information
 Custom Tools:
 
 SEO analysis tool
@@ -186,7 +186,7 @@ Quality Report: Scores and recommendations
 Prerequisites
 
 Python 3.8 or higher
-Anthropic API key (Claude access)
+Gemini API key (genai access)
 
 Setup Steps
 
@@ -215,7 +215,7 @@ bash# Copy template
 cp .env.template .env
 
 # Edit .env and add your API key
-ANTHROPIC_API_KEY=your_actual_api_key_here
+GEMINI_API_KEY=your_actual_api_key_here
 
 Run the application
 
@@ -329,7 +329,7 @@ pythontools = [{
     "type": "web_search_20250305",
     "name": "web_search"
 }]
-response = self.call_claude(prompt, tools=tools)
+response = self.call_gemini(prompt, tools=tools)
 Custom Tools:
 
 SEO Analyzer: Keyword extraction and optimization
@@ -391,23 +391,23 @@ Quality Report: 5-category evaluation with scores
 
 
 🎓 Capstone Requirements Met
-Category 1: The Pitch (30 points)
-✅ Core Concept & Value (15 points)
+Category 1: The Pitch 
+✅ Core Concept & Value 
 
 Clear problem statement (content creation time)
 Innovative solution (multi-agent pipeline)
 Agents central to solution
 Measurable value (6-7 hours saved)
 
-✅ Writeup (15 points)
+✅ Writeup 
 
 Comprehensive README
 Clear architecture description
 Problem, solution, and value articulated
 Technical details included
 
-Category 2: Implementation (70 points)
-✅ Technical Implementation (50 points)
+Category 2: Implementation 
+✅ Technical Implementation 
 Demonstrates 6 key concepts (required 3):
 
 ✅ Multi-agent system (sequential, parallel, orchestrator)
@@ -425,7 +425,7 @@ Error handling
 Type hints
 Modular design
 
-✅ Documentation (20 points)
+✅ Documentation
 
 Detailed README.md
 Setup instructions
@@ -433,16 +433,6 @@ Architecture diagrams (in ASCII)
 Usage examples
 Code comments throughout
 
-Bonus Points (20 points potential)
-🎁 Available Bonuses:
-
-✅ Effective tool use (5 points) - Web search + custom tools
-⚠️ Gemini use (5 points) - Can be added easily
-✅ Deployment ready (5 points) - Streamlit Cloud compatible
-⚠️ YouTube video (10 points) - To be created
-
-Current Bonus: 10 points
-Potential Total: 110/100 → Capped at 100
 
 🚀 Future Enhancements
 Planned Features
@@ -486,7 +476,7 @@ Content approval workflows
 
 🙏 Acknowledgments
 
-Anthropic - Claude API
+Google - Gemini API
 Streamlit - Web interface framework
 Google - Agents Intensive Course
 
@@ -494,9 +484,9 @@ Google - Agents Intensive Course
 📝 License
 This project is created for the Agents Intensive Capstone Project.
 
-👨‍💻 Author
+👨‍💻 Author Shaukat Hayat
 Created for the Agents Intensive Capstone Project - Concierge Agents Track
-Submission Date: [Your Date]
+Submission Date: 30 Nov 2025
 
 📞 Support
 For questions or issues:
